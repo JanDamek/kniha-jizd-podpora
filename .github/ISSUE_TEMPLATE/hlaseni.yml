@@ -1,0 +1,13 @@
+name: Hlášení chyby / nápad
+description: Nahlaste chybu nebo navrhněte vylepšení
+body:
+  - type: textarea
+    id: popis
+    attributes:
+      label: Co se stalo nebo co navrhujete
+    validations:
+      required: true
+  - type: input
+    id: verze
+    attributes:
+      label: Verze aplikace a zařízení (např. iPhone 15, iOS 19)
